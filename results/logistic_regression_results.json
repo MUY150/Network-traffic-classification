@@ -1,0 +1,10 @@
+{
+  "model": "LogisticRegression",
+  "feature_method": "PCA_46",
+  "valid_acc": 0.07309833024118738,
+  "valid_recall": 0.07309833024118738,
+  "valid_f1": 0.0577867487325507,
+  "test_acc": 0.07944164678858556,
+  "test_recall": 0.07944164678858556,
+  "test_f1": 0.062272319035723306
+}

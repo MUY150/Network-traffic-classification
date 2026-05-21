@@ -1,0 +1,44 @@
+{
+  "experiments": [
+    {
+      "model": "CNN",
+      "feature_method": "PCA_13",
+      "best_epoch": 39,
+      "valid_acc": 0.5866419294990723,
+      "test_acc": 0.618976941425921,
+      "test_f1": 0.6043526397895601
+    },
+    {
+      "model": "CNN",
+      "feature_method": "PCA_46",
+      "best_epoch": 66,
+      "valid_acc": 0.9145684247725064,
+      "test_acc": 0.9153282092057602,
+      "test_f1": 0.9147704648158668
+    },
+    {
+      "model": "CNN",
+      "feature_method": "PCA_full",
+      "best_epoch": 55,
+      "valid_acc": 0.9040021203286509,
+      "test_acc": 0.9185793798038696,
+      "test_f1": 0.9185247874372745
+    },
+    {
+      "model": "Transformer",
+      "feature_method": "PCA_46",
+      "best_epoch": 60,
+      "valid_acc": 0,
+      "test_acc": 0,
+      "test_f1": 0
+    }
+  ],
+  "best_result": {
+    "model": "CNN",
+    "feature_method": "PCA_full",
+    "best_epoch": 55,
+    "valid_acc": 0.9040021203286509,
+    "test_acc": 0.9185793798038696,
+    "test_f1": 0.9185247874372745
+  }
+}
